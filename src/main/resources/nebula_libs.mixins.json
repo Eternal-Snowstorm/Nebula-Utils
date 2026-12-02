@@ -13,7 +13,6 @@
 		"vanilla.FluidTypeMixin"
 	],
 	"client": [
-		"vanilla.EntityAccessor",
 		"vanilla.FogRendererMixin",
 		"vanilla.ScreenEffectRendererMixin"
 	],
