@@ -12,26 +12,18 @@ import dev.latvian.mods.kubejs.event.EventHandler;
  * </p>
  *
  * <ul>
- *     <li>{@code NebulaEvents.registerMaterial((event) => {})} - 注册材料(启动脚本), 命名空间用
- *     {@code event.namespace("cmi")} 设置</li>
  *     <li>{@code NebulaEvents.registerJeiAliases((event) => {})} - 注册 JEI 别名(客户端脚本)</li>
  * </ul>
  */
 public class NebulaEventJS {
 	private static final EventGroup GROUP;
-	public static final EventHandler
-			JEI_ALIASES_EVENT,
-			REGISTER_MATERIAL_EVENT;
+	public static final EventHandler JEI_ALIASES_EVENT;
 
 	static {
 		GROUP = EventGroup.of("NebulaEvents");
 
 		JEI_ALIASES_EVENT = GROUP.client("registerJeiAliases", () -> {
 			return RegisterIngredientAliasesEventJS.class;
-		});
-
-		REGISTER_MATERIAL_EVENT = GROUP.startup("registerMaterial", () -> {
-			return RegisterMaterialEventJS.class;
 		});
 	}
 

@@ -10,8 +10,6 @@ import com.simibubi.create.foundation.utility.CreateLang;
 import dev.celestiacraft.libs.NebulaLibs;
 import dev.celestiacraft.libs.api.register.tool.tier.TierBuilder;
 import dev.celestiacraft.libs.client.NebulaLang;
-import dev.celestiacraft.libs.common.material.*;
-import dev.celestiacraft.libs.common.material.event.RegisterMaterialEvent;
 import dev.celestiacraft.libs.compat.ICheckModLoaded;
 import dev.celestiacraft.libs.compat.curios.ICuriosHelper;
 import dev.celestiacraft.libs.compat.jade.util.CommonJadeTipProvider;
@@ -71,7 +69,6 @@ public class NebulaKubeJSPlugin extends KubeJSPlugin {
 
 		bindCommon(event);
 		bindJson(event);
-		bindMaterial(event);
 		bindTags(event);
 		bindTools(event);
 		bindTCon(event);
@@ -99,18 +96,6 @@ public class NebulaKubeJSPlugin extends KubeJSPlugin {
 		event.add("Gson", Gson.class);
 		event.add("GsonBuilder", GsonBuilder.class);
 		event.add("GsonBuildConfig", GsonBuildConfig.class);
-	}
-
-	private void bindMaterial(BindingsEvent event) {
-		event.add("NebulaMaterial", NebulaMaterial.class);
-		event.add("IMaterialType", IMaterialType.class);
-		event.add("MaterialTypes", MaterialTypes.class);
-		event.add("IMaterialKind", IMaterialKind.class);
-		event.add("MaterialKinds", MaterialKinds.class);
-		event.add("IMiningLevel", IMiningLevel.class);
-		event.add("MiningLevels", MiningLevels.class);
-		event.add("MaterialManager", MaterialManager.class);
-		event.add("RegisterMaterialEvent", RegisterMaterialEvent.class);
 	}
 
 	private void bindTools(BindingsEvent event) {
